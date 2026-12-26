@@ -1,2 +1,58 @@
-# Blinkit-Grocery-Sales-Dashboard
-Interactive Excel dashboard exploring Blinkit grocery sales, product categories, outlet performance and ratings using PivotTables, PivotCharts and slicers.
+# ⚡ Blinkit Grocery Sales Dashboard
+
+## 📌 Introduction
+
+The Blinkit Grocery Sales Dashboard is an interactive Microsoft Excel dashboard for exploring grocery sales performance across product categories, outlet types, outlet sizes and location tiers.
+
+This portfolio case study focuses on understanding retail sales patterns, comparing outlet performance and interpreting key business metrics through interactive visualizations.
+
+## 📊 Key Performance Indicators
+
+- **Total Sales:** Overall sales value across the dataset.
+- **Average Sales:** Average sales value per record.
+- **Item Records:** Number of item records in the dataset.
+- **Average Rating:** Average product rating.
+
+## 🛒 Analysis Areas
+
+### Product Analysis
+- Sales performance by item type.
+- Regular-fat versus low-fat product sales.
+- Top-performing product categories.
+
+### Outlet Analysis
+- Sales comparison by outlet type.
+- Sales distribution by outlet size.
+- Location-wise sales performance.
+
+### Retail Performance
+- Comparison of sales across location tiers.
+- Exploration of product ratings.
+- Interactive filtering of dashboard metrics.
+
+## 🛠️ Tools and Techniques
+
+- Microsoft Excel
+- PivotTables
+- PivotCharts
+- Interactive Slicers
+- KPI Reporting
+- Data Visualization
+
+## 🖼️ Dashboard Preview
+
+![Blinkit Grocery Sales Dashboard](Dashboard_Preview.png)
+
+## 📂 Project Structure
+
+- `Blinkit_Grocery_Sales_Dashboard.xlsx` — Interactive Excel workbook
+- `Dashboard_Preview.png` — Dashboard screenshot
+- `README.md` — Project documentation
+
+## 🚀 How to Use
+
+1. Download the Excel workbook.
+2. Open it in Microsoft Excel.
+3. Navigate to the DashBoard worksheet.
+4. Use the available slicers to explore sales performance.
+5. Clear the filters to return to the overall view.
