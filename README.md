@@ -41,7 +41,7 @@ This portfolio case study focuses on understanding retail sales patterns, compar
 
 ## 🖼️ Dashboard Preview
 
-![Blinkit Grocery Sales Dashboard](Dashboard_Preview.png)
+![Blinkit Grocery Sales Dashboard](Dashboard.png)
 
 ## 📂 Project Structure
 
