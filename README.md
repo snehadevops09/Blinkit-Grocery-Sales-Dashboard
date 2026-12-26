@@ -56,3 +56,4 @@ This portfolio case study focuses on understanding retail sales patterns, compar
 3. Navigate to the DashBoard worksheet.
 4. Use the available slicers to explore sales performance.
 5. Clear the filters to return to the overall view.
+
