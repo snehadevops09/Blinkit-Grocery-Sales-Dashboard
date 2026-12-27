@@ -2,6 +2,9 @@
 ![Tool](https://img.shields.io/badge/Tool-Microsoft%20Excel-217346)
 ![Domain](https://img.shields.io/badge/Domain-Retail%20Analytics-007D91)
 ![Project](https://img.shields.io/badge/Project-Data%20Analytics-0078B5)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Blinkit](https://img.shields.io/badge/Blinkit-F8CB46?style=flat-square)
+![Retail](https://img.shields.io/badge/Retail%20Analytics-174B35?style=flat-square)
 
 ## 📌 Introduction
 
