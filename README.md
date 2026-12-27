@@ -1,9 +1,3 @@
-# ⚡ Blinkit Grocery Sales Dashboard
-![Tool](https://img.shields.io/badge/Tool-Microsoft%20Excel-217346)
-![Domain](https://img.shields.io/badge/Domain-Retail%20Analytics-007D91)
-![Project](https://img.shields.io/badge/Project-Data%20Analytics-0078B5)
-
-
 # 🛒 BlinkIT Grocery Sales Dashboard
 
 ![Microsoft Excel](https://img.shields.io/badge/Tool-Microsoft_Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
